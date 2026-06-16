@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: telegram-music-bot
+    env: docker
+    plan: free
+    region: ohio
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
+      - key: WEBHOOK_HOST
+        sync: false
+      - key: PORT
+        value: 8080
